@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио веб-разработчика</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Навигация -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="logo">DEV<span>PORT</span></a>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Главная</a></li>
+                <li><a href="#about" class="nav-link">Обо мне</a></li>
+                <li><a href="#skills" class="nav-link">Навыки</a></li>
+                <li><a href="#projects" class="nav-link">Проекты</a></li>
+                <li><a href="#contact" class="nav-link">Контакты</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary">Связаться</a>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Открыть меню">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Главная секция -->
+    <section class="hero" id="home">
+        <div class="hero-container container">
+            <div class="hero-content">
+                <span class="badge">Веб-разработчик</span>
+                <h1 class="hero-title">
+                    Создаю современные <br>
+                    <span class="gradient-text">веб-сайты</span>
+                </h1>
+                <p class="hero-description">
+                    Разрабатываю адаптивные, быстрые и привлекательные веб-приложения с акцентом на пользовательский опыт и чистый код.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Мои работы</a>
+                    <a href="#contact" class="btn btn-outline">Написать мне</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-value">3+</span>
+                        <span class="stat-label">года опыта</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">15+</span>
+                        <span class="stat-label">завершённых проектов</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">100%</span>
+                        <span class="stat-label">отдача</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-card">
+                    <div class="code-header">
+                        <div class="code-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="code-lang">index.html</span>
+                    </div>
+                    <div class="code-body">
+                        <div class="code-line"><span class="code-tag">&lt;!</span><span class="code-keyword">DOCTYPE</span> <span class="code-keyword">html</span><span class="code-tag">&gt;</span></div>
+                        <div class="code-line"><span class="code-tag">&lt;</span><span class="code-keyword">html</span><span class="code-tag">&gt;</span></div>
+                        <div class="code-line indent"><span class="code-tag">&lt;</span><span class="code-keyword">head</span><span class="code-tag">&gt;</span></div>
+                        <div class="code-line indent2"><span class="code-tag">&lt;</span><span class="code-keyword">meta</span> <span class="code-attr">charset</span><span class="code-punctuation">=</span><span class="code-string">"UTF-8"</span><span class="code-tag">&gt;</span></div>
+                        <div class="code-line indent2"><span class="code-tag">&lt;</span><span class="code-keyword">title</span><span class="code-tag">&gt;</span>Dev<span class="code-tag">&lt;</span>/<span class="code-keyword">title</span><span class="code-tag">&gt;</span></div>
+                        <div class="code-line indent"><span class="code-tag">&lt;/</span><span class="code-keyword">head</span><span class="code-tag">&gt;</span></div>
+                        <div class="code-line indent"><span class="code-tag">&lt;</span><span class="code-keyword">body</span><span class="code-tag">&gt;</span></div>
+                        <div class="code-line indent2"><span class="code-tag">&lt;</span><span class="code-keyword">h1</span><span class="code-tag">&gt;</span>Hello,<span class="code-tag">&lt;</span>/<span class="code-keyword">h1</span><span class="code-tag">&gt;</span></div>
+                        <div class="code-line indent"><span class="code-tag">&lt;/</span><span class="code-keyword">body</span><span class="code-tag">&gt;</span></div>
+                        <div class="code-line"><span class="code-tag">&lt;/</span><span class="code-keyword">html</span><span class="code-tag">&gt;</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Обо мне -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Обо мне</span>
+                <h2 class="section-title">Меня зовут <span class="gradient-text">Иван Петров</span></h2>
+                <p class="section-description">Фронтенд-разработчик с passion к созданию чистого, поддерживаемого и производительного кода.</p>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-content reveal">
+                    <h3>Чем я занимаюсь</h3>
+                    <p>
+                        Я разрабатываю современные веб-интерфейсы, которые выглядят отлично на любых устройствах. 
+                        Моя цель — создать продукт, который не только красив, но и удобен в использовании.
+                    </p>
+                    <p>
+                        Специализируюсь на HTML5, CSS3, JavaScript и современных фреймворках. 
+                        Всегда следую лучшим практикам веб-разработки и уделяю внимание деталям.
+                    </p>
+                    <ul class="about-list">
+                        <li><i class="fas fa-check-circle"></i> Разработка адаптивных интерфейсов</li>
+                        <li><i class="fas fa-check-circle"></i> Оптимизация производительности</li>
+                        <li><i class="fas fa-check-circle"></i> Кроссбраузерная вёрстка</li>
+                        <li><i class="fas fa-check-circle"></i> Интеграция с API</li>
+                        <li><i class="fas fa-check-circle"></i> Git и командная разработка</li>
+                    </ul>
+                </div>
+                <div class="about-image reveal">
+                    <div class="image-placeholder">
+                        <div class="image-frame"></div>
+                        <div class="image-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Навыки -->
+    <section class="skills section-padding" id="skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Навыки</span>
+                <h2 class="section-title">Мои <span class="gradient-text">инструменты</span></h2>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-category reveal">
+                    <h3><i class="fab fa-html5"></i> HTML5</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95"></div>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3><i class="fab fa-css3-alt"></i> CSS3</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90"></div>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3><i class="fab fa-js"></i> JavaScript</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3><i class="fab fa-react"></i> React</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="75"></div>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3><i class="fab fa-node-js"></i> Node.js</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="70"></div>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3><i class="fab fa-git-alt"></i> Git</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Проекты -->
+    <section class="projects section-padding" id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Проекты</span>
+                <h2 class="section-title">Мои <span class="gradient-text">работы</span></h2>
+                <p class="section-description">Отобранные проекты, над которыми я работал.</p>
+            </div>
+            
+            <div class="projects-grid">
+                <article class="project-card reveal">
+                    <div class="project-image">
+                        <div class="project-img-placeholder"></div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">Веб-приложение</span>
+                        <h3 class="project-title">Интернет-магазин</h3>
+                        <p class="project-description">Полноценный интернет-магазин с корзиной, фильтрацией товаров и личным кабинетом пользователя.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-image">
+                        <div class="project-img-placeholder"></div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">Лендинг</span>
+                        <h3 class="project-title">Портфолио дизайнера</h3>
+                        <p class="project-description">Современный лендинг-портфолио с анимациями и интерактивными элементами для графического дизайнера.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-image">
+                        <div class="project-img-placeholder"></div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">DashBoard</span>
+                        <h3 class="project-title">Админ-панель</h3>
+                        <p class="project-description">Административная панель для управления контентом с графиками, таблицами и системой уведомлений.</p>
+                        <div class="project-tech">
+                            <span>Vue.js</span>
+                            <span>Tailwind</span>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!-- Контакты -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info reveal">
+                    <div class="section-header">
+                        <span class="section-tag">Контакты</span>
+                        <h2 class="section-title">Давайте <span class="gradient-text">свяжемся</span></h2>
+                        <p class="section-description">Есть идея или проект? Напишите мне, и мы обсудим детали.</p>
+                    </div>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>ivan@example.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-telegram"></i>
+                            </div>
+                            <div>
+                                <h4>Telegram</h4>
+                                <p>@ivan_dev</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div>
+                                <h4>GitHub</h4>
+                                <p>github.com/ivandev</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="socials">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Имя</label>
+                        <input type="text" id="name" name="name" placeholder="Как вас зовут?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Ваш email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Тема</label>
+                        <input type="text" id="subject" name="subject" placeholder="О чём хотите поговорить?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Напишите ваше сообщение..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Отправить сообщение</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">DEV<span>PORT</span></div>
+            <p class="footer-text">© 2024 Иван Петров. Все права защищены.</p>
+            <div class="footer-links">
+                <a href="#home">Главная</a>
+                <a href="#about">Обо мне</a>
+                <a href="#projects">Проекты</a>
+                <a href="#contact">Контакты</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
